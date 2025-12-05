@@ -1,0 +1,17 @@
+{
+  "name": "evan-wasm",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "evan_wasm_bg.wasm",
+    "evan_wasm.js",
+    "evan_wasm_bg.js",
+    "evan_wasm.d.ts"
+  ],
+  "main": "evan_wasm.js",
+  "types": "evan_wasm.d.ts",
+  "sideEffects": [
+    "./evan_wasm.js",
+    "./snippets/*"
+  ]
+}

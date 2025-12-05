@@ -1,0 +1,23 @@
+import { ComponentFixture, TestBed } from '@angular/core/testing';
+
+import { ImageFilter } from './image-filter';
+
+describe('ImageFilter', () => {
+  let component: ImageFilter;
+  let fixture: ComponentFixture<ImageFilter>;
+
+  beforeEach(async () => {
+    await TestBed.configureTestingModule({
+      imports: [ImageFilter]
+    })
+    .compileComponents();
+
+    fixture = TestBed.createComponent(ImageFilter);
+    component = fixture.componentInstance;
+    fixture.detectChanges();
+  });
+
+  it('should create', () => {
+    expect(component).toBeTruthy();
+  });
+});

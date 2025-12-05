@@ -1,0 +1,5 @@
+.scaled-canvas {
+  max-width: 100%; /* or 100% for responsive */
+  height: auto;     /* keep aspect ratio */
+  border: 1px solid #ccc;
+}

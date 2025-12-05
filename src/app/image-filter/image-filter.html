@@ -1,0 +1,21 @@
+<h2>WASM Image Filter Demo</h2>
+
+<input type="file" (change)="onFileSelected($event)" accept="image/*" />
+
+<label for="filterSelect">Choose filter:</label>
+<select id="filterSelect" [(ngModel)]="selectedFilter" (change)="onFilterChange()">
+  <option *ngFor="let f of filters" [value]="f.value">{{ f.label }}</option>
+</select>
+
+<div style="display:flex; gap:20px; margin-top:20px;">
+  <div>
+    <h3>Original Image</h3>
+    <canvas #originalCanvas class="scaled-canvas"></canvas>
+  </div>
+  <div>
+    <h3>Filtered Image</h3>
+    <canvas #grayCanvas class="scaled-canvas"></canvas>
+    <br>
+    <button (click)="downloadFiltered()">Download Image</button>
+  </div>
+</div>
