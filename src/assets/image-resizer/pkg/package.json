@@ -1,0 +1,17 @@
+{
+  "name": "rust-image-resizer",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "rust_image_resizer_bg.wasm",
+    "rust_image_resizer.js",
+    "rust_image_resizer_bg.js",
+    "rust_image_resizer.d.ts"
+  ],
+  "main": "rust_image_resizer.js",
+  "types": "rust_image_resizer.d.ts",
+  "sideEffects": [
+    "./rust_image_resizer.js",
+    "./snippets/*"
+  ]
+}
