@@ -1,0 +1,41 @@
+<div class="image-resizer-container">
+    <h2>Image Resizer</h2>
+
+    <!-- Upload Section -->
+    <div class="upload-section">
+        <input type="file" (change)="onFileSelected($event)" accept="image/*" />
+    </div>
+
+    <!-- Resize Controls -->
+    <div class="resize-controls">
+        <label>
+            Width:
+            <input type="number" [(ngModel)]="resizeWidth" min="1" />
+        </label>
+        <label>
+            Height:
+            <input type="number" [(ngModel)]="resizeHeight" min="1" />
+        </label>
+        <button (click)="resizeImage()">Resize</button>
+    </div>
+    <!-- Download Button -->
+    <div class="download-section" *ngIf="resizedReady">
+        <button (click)="downloadResized()">Download Resized Image</button>
+    </div>
+
+    <!-- Canvas Previews -->
+    <div class="canvas-container">
+        <div class="canvas-box">
+            <h3>Resized</h3>
+            <canvas #resizedCanvas></canvas>
+        </div>
+
+        <div class="canvas-box">
+            <h3>Original</h3>
+            <canvas #originalCanvas></canvas>
+        </div>
+
+    </div>
+
+
+</div>
